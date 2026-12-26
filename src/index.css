@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", "Noto Sans Thai", system-ui, sans-serif;
+  --font-sans: "Noto Sans Thai", "Outfit", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-canvas: var(--fg-canvas);
+  --color-surface: var(--fg-surface);
+  --color-surface-raised: var(--fg-surface-raised);
+  --color-hairline: var(--fg-hairline);
+  --color-ink: var(--fg-ink);
+  --color-ink-muted: var(--fg-ink-muted);
+  --color-accent: var(--fg-accent);
+  --color-accent-hover: var(--fg-accent-hover);
+  --color-accent-ink: var(--fg-accent-ink);
+  --color-accent-text: var(--fg-accent-text);
+}
+
+:root {
+  --fg-canvas: #f4f6f9;
+  --fg-surface: #ffffff;
+  --fg-surface-raised: #eef2f6;
+  --fg-hairline: #dce3ec;
+  --fg-ink: #111827;
+  --fg-ink-muted: #526071;
+  --fg-accent: #c7f36b;
+  --fg-accent-hover: #b6e655;
+  --fg-accent-ink: #10141c;
+  --fg-accent-text: #466900;
+}
+
+.dark {
+  --fg-canvas: #10141c;
+  --fg-surface: #171e28;
+  --fg-surface-raised: #1e2633;
+  --fg-hairline: #293342;
+  --fg-ink: #f4f7fa;
+  --fg-ink-muted: #98a6b8;
+  --fg-accent: #c7f36b;
+  --fg-accent-hover: #b6e655;
+  --fg-accent-ink: #10141c;
+  --fg-accent-text: #c7f36b;
+}
+
+@layer base {
+  html {
+    background-color: var(--fg-canvas);
+    color: var(--fg-ink);
+    font-family: "Noto Sans Thai", "Outfit", system-ui, sans-serif;
+    scroll-padding-top: 84px;
+  }
+
+  body {
+    background-color: var(--fg-canvas);
+    color: var(--fg-ink);
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--fg-accent-text);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: "Outfit", "Noto Sans Thai", system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "FIXGO Thailand",
+  "description": "แพลตฟอร์มเรียกช่างใกล้คุณ จองงาน ประเมินราคา ติดตามสถานะ และตั้งรอบแจ้งเตือนบำรุงรักษาอัจฉริยะในที่เดียว",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
